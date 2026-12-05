@@ -1,0 +1,28 @@
+[
+  {
+    "titlePrefix": "Automation Test Event",
+    "description": "Automation Test Event 1",
+    "category": "Conference",
+    "city": "Bangalore",
+    "venue": "Automation venue",
+    "dateTime": "2026-12-30T10:00",
+    "price": "100.00",
+    "totalseats": "100",
+    "firstName": "automation test",
+    "email": "user1@gmail.com",
+    "phone": "1234567890"
+  },
+  {
+    "titlePrefix": "Music Concert",
+    "description": "Music Concert 1",
+    "category": "Concert",
+    "city": "Mumbai",
+    "venue": "Hitec venue",
+    "dateTime": "2026-12-31T10:00",
+    "price": "100.00",
+    "totalseats": "100",
+    "firstName": "Music test",
+    "email": "user2@gmail.com",
+    "phone": "1234567890"
+  }
+]
